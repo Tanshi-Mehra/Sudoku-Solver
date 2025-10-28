@@ -2,7 +2,7 @@
 
 ## Overview
 This project is a simple Sudoku Solver web application that allows users to input known numbers into a Sudoku grid and automatically solves it using a backtracking algorithm. The application features a user-friendly interface with functionalities to solve or reset the grid.  
-Check the website here [Live](https://kshitijnegi12.github.io/Sudoku-Solver/)
+Check the website here [Live](https://tanshi-mehra.github.io/Sudoku-Solver/)
 ## Features
 - **Interactive Sudoku Grid**: Users can input known numbers directly into the grid.
 - **Solve Button**: Solves the Sudoku puzzle and fills in the remaining numbers.
